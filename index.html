@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مقایسه قیمت ابزارهای SaaS | تومان</title>
+<style>
+:root { --bg:#111; --fg:#eee; --accent:#10b981; --card:#1e1e1e; }
+body.light { --bg:#f9f9f9; --fg:#111; --accent:#059669; --card:#fff; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:Vazirmatn,Tahoma,sans-serif; background:var(--bg); color:var(--fg); }
+.container { max-width:1100px; margin:0 auto; padding:20px; }
+header { display:flex; justify-content:space-between; padding:20px 0; }
+.toggle { cursor:pointer; padding:8px 16px; border:1px solid var(--accent); border-radius:20px; }
+h1 { text-align:center; margin:40px 0; font-size:2.5rem; }
+table { width:100%; border-collapse:collapse; margin:40px 0; }
+th, td { padding:16px; text-align:center; border-bottom:1px solid #333; }
+th { background:var(--card); }
+.highlight { background:var(--accent); color:#000; font-weight:bold; }
+.cta { display:block; text-align:center; margin:40px; }
+.cta a { background:var(--accent); color:#000; padding:14px 32px; border-radius:8px; text-decoration:none; font-weight:bold; }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+<header>
+<div>مقایسه‌یار</div>
+<div class="toggle" onclick="document.body.classList.toggle('light')">تم/روشن</div>
+</header>
+<h1>مقایسه قیمت ابزارهای محبوب SaaS</h1>
+<p style="text-align:center; opacity:0.8;">قیمت‌ها به تومان (آذر ۱۴۰۵)</p>
+<table>
+<tr><th>ابزار</th><th>پلن رایگان</th><th>پلن حرفه‌ای</th><th>پلن تیمی</th></tr>
+<tr><td>فاکتوریار</td><td>رایگان</td><td class="highlight">۴۹۰,۰۰۰</td><td>۱,۲۹۰,۰۰۰</td></tr>
+<tr><td>کرم‌یار</td><td>رایگان</td><td>۵۹۰,۰۰۰</td><td class="highlight">۱,۴۹۰,۰۰۰</td></tr>
+<tr><td>اتومیت‌یار</td><td>رایگان</td><td>۳۹۰,۰۰۰</td><td>۹۹۰,۰۰۰</td></tr>
+</table>
+<div class="cta"><a href="#">شروع رایگان</a></div>
+</div>
+</body>
+</html>
